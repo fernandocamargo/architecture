@@ -1,3 +1,6 @@
+> [!WARNING]
+> Archived, for archaeological purposes only. This is an old experiment, kept public as a record of how an idea grew. It is not maintained and not meant for use. The idea lives on in [framework-demo](https://github.com/fernandocamargo/framework-demo).
+
 This project was bootstrapped with [Create React App](https://github.com/facebookincubator/create-react-app).
 
 Below you will find some information on how to perform common tasks.<br>
