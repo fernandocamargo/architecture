@@ -43,9 +43,9 @@ export default compose(
 
 ## Where it was going
 
-Every component repeats the same `composition.js` and the same `index.js`. If every folder is wired the same way, a machine can do the wiring.
+47 folders have a `composition.js` that stacks their files by hand, and 46 of them have the same `index.js`. When folders are wired this alike, a machine can do the wiring.
 
-That is the whole road from here. Every later attempt tries to delete `composition.js`.
+The road from here is mostly about deleting `composition.js`.
 
 ## The road
 
